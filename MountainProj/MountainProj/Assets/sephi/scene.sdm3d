@@ -1,0 +1,19 @@
+!Model
+Id: 2ede8606-21a1-40f9-887b-aa0b0a22c543
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../character/scene.gltf
+Skeleton: e551714d-aead-4eda-980c-dbfff3424314:sephi/scene Skeleton
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f86f9e3e33042037919a4a09857c935c:
+        Name: Material_408
+        MaterialInstance:
+            Material: c8ce47c4-b01c-4735-a436-b949f06ea5a7:sephi/Material_408
+    4f1640de171f6946e0543c007a8e8bc1:
+        Name: Material_409
+        MaterialInstance:
+            Material: 72a97561-47d9-4114-a886-dd6f6813dfce:sephi/Material_409
+Modifiers: {}
+~SourceHashes:
+    8eb80a97b38f8478186c14bc7f8d7c2b~../character/scene.gltf: e63c716ad1f4590c32d10c2a1ba8f294

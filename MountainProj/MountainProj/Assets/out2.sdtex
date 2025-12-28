@@ -1,0 +1,10 @@
+!Texture
+Id: 7d38770e-b201-43ed-9298-9fb4bb2c4ed3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file out2.png
+IsCompressed: false
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+GenerateMipmaps: false
+IsStreamable: false

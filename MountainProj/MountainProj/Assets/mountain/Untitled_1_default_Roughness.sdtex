@@ -1,0 +1,7 @@
+!Texture
+Id: 150d1f12-c229-4a83-b748-9a37b2bd33d2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../mountain-low-poly/textures/Untitled_1_default_Roughness.png
+Type: !GrayscaleTextureType {}
+GenerateMipmaps: false

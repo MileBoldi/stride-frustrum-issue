@@ -1,0 +1,10 @@
+﻿shader ColorLookup : ColorTransformShader, Texturing
+{
+    Texture2D lutTexture;
+    //streams.TexCoord.xy # screen uvs
+    override float4 Compute(float4 color)
+    {
+        float4 c = lutTexture.Sample(Sampler,float2(color.x/86 + clamp((floor(color.z*86))/86+0.00003,0,1),color.y));
+        return c;
+    }
+};

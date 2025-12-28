@@ -1,0 +1,13 @@
+!Skeleton
+Id: e551714d-aead-4eda-980c-dbfff3424314
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../character/scene.gltf
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Nodes:
+    4a3a3043ff8799c0a535523d1261f24d: {Name: Sketchfab_model, Depth: 0}
+    0a0208ac0dbf326493bfebe13edd5238: {Name: Sephirothdiss.obj.cleaner.materialmerger.gles, Depth: 1}
+    14d3f9be46d2fab2633c1cff21d86a23: {Name: Object_2, Depth: 2}
+    335370393d696a8f4adb7ffb95520fc2: {Name: Object_3, Depth: 2}
+~SourceHashes:
+    18e8f9c30e9c0ee30e29a4dbc8832d96~../character/scene.gltf: e63c716ad1f4590c32d10c2a1ba8f294

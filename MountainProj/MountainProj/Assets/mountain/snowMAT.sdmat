@@ -1,0 +1,62 @@
+!MaterialAsset
+Id: e4951b37-a858-44bf-948a-37b9569a2093
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Attributes:
+    Tessellation: !MaterialTessellationPNFeature
+        TriangleSize: 14.0
+        AdjacentEdgeAverage: false
+    Displacement: !MaterialDisplacementMapFeature
+        DisplacementMap: !ComputeShaderClassScalar
+            MixinReference: SnowDisplacement
+            Generics: {}
+            CompositionNodes:
+                ef0370a6106124d787188e8ec7ef93da~texLow: !ComputeTextureScalar
+                    Texture: d056e2f9-96f8-4dbc-9c87-c7ceff17d67b:mountain/heightmap
+                    FallbackValue:
+                        Value: 1.0
+                    Channel: B
+                    Scale: {X: 1.0, Y: 1.0}
+                    Offset: {X: 0.0, Y: 0.0}
+                a585490abd95c4aa9030d4d44ec57ae8~texHigh: !ComputeTextureScalar
+                    Texture: d056e2f9-96f8-4dbc-9c87-c7ceff17d67b:mountain/heightmap
+                    FallbackValue:
+                        Value: 1.0
+                    Channel: G
+                    Scale: {X: 1.0, Y: 1.0}
+                    Offset: {X: 0.0, Y: 0.0}
+                a2124d0713e9323711b12af9214d8908~globalOffset: !ComputeFloat
+                    Value: -7.5
+        Intensity: !ComputeFloat
+            Value: 1.0
+        ScaleAndBias: false
+        Stage: Vertex
+    Diffuse: !MaterialDiffuseMapFeature
+        DiffuseMap: !ComputeTextureColor
+            Texture: 0e00ff0f-9362-4ddd-a023-a797e355dc44:mountain/snowTexture
+            FallbackValue:
+                Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+            Scale: {X: 10.0, Y: 10.0}
+            Offset: {X: 0.0, Y: 0.0}
+            Swizzle: null
+    DiffuseModel: !MaterialDiffuseLambertModelFeature {}
+    Specular: !MaterialSpecularMapFeature
+        Enabled: false
+        SpecularMap: !ComputeTextureColor
+            FallbackValue:
+                Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+            Scale: {X: 1.0, Y: 1.0}
+            Offset: {X: 0.0, Y: 0.0}
+            Swizzle: null
+        Intensity: !ComputeFloat
+            Value: 1.0
+    SpecularModel: !MaterialSpecularMicrofacetModelFeature
+        Enabled: false
+        Fresnel: !MaterialSpecularMicrofacetFresnelSchlick {}
+        Visibility: !MaterialSpecularMicrofacetVisibilitySmithSchlickGGX {}
+        NormalDistribution: !MaterialSpecularMicrofacetNormalDistributionGGX {}
+        Environment: !MaterialSpecularMicrofacetEnvironmentGGXLUT {}
+    Overrides:
+        UVScale: {X: 1.0, Y: 1.0}
+    CullMode: None
+Layers: {}

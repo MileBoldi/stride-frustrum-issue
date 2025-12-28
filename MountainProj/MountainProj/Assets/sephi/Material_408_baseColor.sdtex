@@ -1,0 +1,7 @@
+!Texture
+Id: b48ac4f1-3cab-453a-86a0-fbb448c9bdf6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../character/textures/Material_408_baseColor.png
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

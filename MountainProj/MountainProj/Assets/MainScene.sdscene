@@ -1,0 +1,315 @@
+!SceneAsset
+Id: e0a1f16c-b3ae-4e73-979c-19a8a63f7e13
+SerializedVersion: {Stride: 3.1.0.1}
+Tags: []
+ChildrenIds: []
+Offset: {X: 0.0, Y: 0.0, Z: 0.0}
+Hierarchy:
+    RootParts:
+        - ref!! 9f2f34b7-9ae1-4de7-b9fe-aa68c1e02421
+        - ref!! 9bf8493a-46d8-499a-9839-bc8ddfc1521e
+        - ref!! 18530c40-4c66-484b-8a9b-7b9f7ffe2246
+        - ref!! c5a3804d-e783-4120-8ac4-326fee1d8972
+        - ref!! e15149e3-3d7a-498f-87b7-5ac4361ee5d7
+        - ref!! 83d85860-0ba1-4898-bd92-ec20a793afcd
+        - ref!! bf76a3e8-6e47-460a-bb1e-323f61827eb5
+        - ref!! 9b245d9b-4116-4297-be95-0761e0ae8ae0
+        - ref!! c4c00f15-b49d-45ed-9ecd-ba80b0160d5f
+        - ref!! bedd372d-9351-4931-818b-2fe0d0913a27
+        - ref!! eaf6056c-f8e9-4ba0-8fb9-f9334ed9cab8
+    Parts:
+        -   Entity:
+                Id: 18530c40-4c66-484b-8a9b-7b9f7ffe2246
+                Name: Directional light
+                Components:
+                    dad3cb9162e51e8d72555c30363a85a8: !TransformComponent
+                        Id: 3d9feae6-1fab-41bb-9839-6e50806b1e20
+                        Position: {X: 0.0, Y: 2.0, Z: 0.0}
+                        Rotation: {X: 1.131334E-08, Y: -0.9659258, Z: -0.25881904, W: -4.222196E-08}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    a727bbed307ce2fdcd28fcd75553f285: !LightComponent
+                        Id: ace195c5-2169-4b6a-b1d3-073df11da434
+                        Type: !LightDirectional
+                            Color: !ColorRgbProvider
+                                Value: {R: 1.0, G: 1.0, B: 1.0}
+                            Shadow:
+                                Enabled: true
+                                Filter: !LightShadowMapFilterTypePcf
+                                    FilterSize: Filter5x5
+                                Size: Large
+                                DepthRange: {}
+                                PartitionMode: !LightDirectionalShadowMap.PartitionLogarithmic {}
+                                ComputeTransmittance: false
+                                BiasParameters: {}
+                        Intensity: 2.0
+        -   Entity:
+                Id: 83d85860-0ba1-4898-bd92-ec20a793afcd
+                Name: Sphere
+                Components:
+                    334ea384b3ffee39b98086da45c6b4b0: !TransformComponent
+                        Id: 50dd4c2e-6543-48c2-a76c-d7ba75f096f4
+                        Position: {X: 23.998833, Y: 1.2858944, Z: -30.684364}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 20.0, Y: 20.0, Z: 20.0}
+                        Children: {}
+                    b61c1633a725e841131dab1b7aafb473: !ModelComponent
+                        Id: f36792fe-629e-4c52-964d-9fd208a0436d
+                        Model: d1c289c9-c6ca-43d5-b445-0c1bded4dd8a:other/Sphere
+                        Materials: {}
+                    cb6a39aa6471f3a5f26682c8df836918: !StaticColliderComponent
+                        Id: 838ab336-a1c9-4fd2-a34a-0a6a01cfe65b
+                        CanSleep: false
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            e5bb0f67a903e96a5c201f6497a821c7: !SphereColliderShapeDesc
+                                Is2D: false
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+        -   Folder: null
+            Entity:
+                Id: 9b245d9b-4116-4297-be95-0761e0ae8ae0
+                Name: Sphere
+                Components:
+                    334ea384b3ffee39b98086da45c6b4b0: !TransformComponent
+                        Id: 678bedc0-a550-431a-ad06-c039d7de213c
+                        Position: {X: -29.001167, Y: 1.2858944, Z: -28.684364}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 30.0, Y: 30.0, Z: 30.0}
+                        Children: {}
+                    b61c1633a725e841131dab1b7aafb473: !ModelComponent
+                        Id: 1f9ce129-5606-4614-a61d-0e152aa9652d
+                        Model: d1c289c9-c6ca-43d5-b445-0c1bded4dd8a:other/Sphere
+                        Materials: {}
+                    cb6a39aa6471f3a5f26682c8df836918: !StaticColliderComponent
+                        Id: 937b062e-f1ca-4659-807c-28ceb8952fd3
+                        CanSleep: false
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            e5bb0f67a903e96a5c201f6497a821c7: !SphereColliderShapeDesc
+                                Is2D: false
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+        -   Entity:
+                Id: 9bf8493a-46d8-499a-9839-bc8ddfc1521e
+                Name: Camera
+                Components:
+                    59bdf32fcf13c5f9c080d419ae35e362: !TransformComponent
+                        Id: 4a564019-6ebe-4f39-9e98-efee49f6d643
+                        Position: {X: 3.1397524, Y: 0.6472993, Z: 0.06535596}
+                        Rotation: {X: 0.061489616, Y: 0.9014875, Z: -0.13650328, W: 0.4060864}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    61af6ca837ed54fa447e1d57ade0f611: !CameraComponent
+                        Id: 9a138fe2-9278-4cfe-af38-e39cefdc33ea
+                        Name: cam
+                        Projection: Perspective
+                        VerticalFieldOfView: 75.0
+                        Slot: 0a076659-0f4e-43ef-9940-f9656213befe
+                    c84bfa929d54cebb980dca57f2fce710: !MountainProj.BasicCameraController,MountainProj
+                        Id: 79dc8578-678c-49f8-90e1-f41d113662a6
+                        Gamepad: false
+                        KeyboardMovementSpeed: {X: 5.0, Y: 5.0, Z: 5.0}
+                        TouchMovementSpeed: {X: 0.7, Y: 0.7, Z: 0.3}
+                        SpeedFactor: 5.0
+                        KeyboardRotationSpeed: {X: 3.0, Y: 3.0}
+                        MouseRotationSpeed: {X: 1.0, Y: 1.0}
+                        TouchRotationSpeed: {X: 1.0, Y: 0.7}
+        -   Entity:
+                Id: 9f2f34b7-9ae1-4de7-b9fe-aa68c1e02421
+                Name: HEIGHT_GENERATOR
+                Components:
+                    0641b70841997bbf946acf8b78e9dcff: !TransformComponent
+                        Id: 7c831057-c152-49e6-a836-43b45dc4f559
+                        Position: {X: -50.0, Y: 0.0, Z: -50.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    e71cd793e2d91be03b0348bd9c512d2b: !MountainProj.HeightmapRecorder,MountainProj
+                        Id: f8bd83a7-595a-486f-ab50-edc64cb5a514
+                        X_Length: 100.0
+                        Z_Length: 100.0
+                        Unit_per_ray: 0.1
+                        maxSlope: 60.0
+                    1ea05fa080cf987f9d2b1f736fd9bcc9: !RigidbodyComponent
+                        Id: 4456a256-f5a3-43b2-b129-292db724dc4e
+                        CanSleep: false
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        IsKinematic: true
+                        Mass: 1.0
+                        LinearDamping: 0.0
+                        AngularDamping: 0.0
+                        OverrideGravity: true
+                        Gravity: {X: 0.0, Y: 0.0, Z: 0.0}
+                        NodeName: null
+                        ColliderShapes:
+                            970f2d7e56385d238e6a39ddd78850c2: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: bedd372d-9351-4931-818b-2fe0d0913a27
+                Name: Untitled 1
+                Components:
+                    d590a7e4be4925ef467255ffabce2a41: !TransformComponent
+                        Id: 95d205d4-6912-4abd-992a-5d786f8c25eb
+                        Position: {X: 1000.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 0.2, Y: 0.2, Z: 0.2}
+                        Children: {}
+                    9b0e5b337dfd23f765671293c6450b98: !ModelComponent
+                        Id: 78c83484-230e-4667-9e59-fccd67ef0341
+                        Model: 712d6289-efbd-4077-9d8e-90dc108ae243:mountain/Untitled 1
+                        Materials:
+                            89a72eaae1fa869714c5c4b99794f597~1: 7565830c-08f4-441b-bf8e-b4289c7881a5:mountain/Material
+                    1964f33542d8aecebfba697fa04f91d2: !StaticColliderComponent
+                        Id: d50dfa7f-78a1-4fa9-8e1c-6a4cc6c8664b
+                        CanSleep: false
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            903489451b004b8981104c63b13f9a53: !StaticMeshColliderShapeDesc
+                                Model: 712d6289-efbd-4077-9d8e-90dc108ae243:mountain/Untitled 1
+        -   Folder: null
+            Entity:
+                Id: bf76a3e8-6e47-460a-bb1e-323f61827eb5
+                Name: Sphere
+                Components:
+                    334ea384b3ffee39b98086da45c6b4b0: !TransformComponent
+                        Id: cdc42599-9a69-4007-ae20-2f397f24d1e7
+                        Position: {X: 28.998833, Y: 1.2858944, Z: 8.315636}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 40.0, Y: 40.0, Z: 40.0}
+                        Children: {}
+                    b61c1633a725e841131dab1b7aafb473: !ModelComponent
+                        Id: f009d86c-e84c-497b-9083-9db7b8848696
+                        Model: d1c289c9-c6ca-43d5-b445-0c1bded4dd8a:other/Sphere
+                        Materials: {}
+                    cb6a39aa6471f3a5f26682c8df836918: !StaticColliderComponent
+                        Id: 893e6687-4ec8-4f8b-a3dd-6473b1a1caeb
+                        CanSleep: false
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            e5bb0f67a903e96a5c201f6497a821c7: !SphereColliderShapeDesc
+                                Is2D: false
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+        -   Entity:
+                Id: c4c00f15-b49d-45ed-9ecd-ba80b0160d5f
+                Name: scene
+                Components:
+                    85a672bca9fda46f5847b419fb412782: !TransformComponent
+                        Id: 02ba586b-2ed0-4a86-aa74-2d89654b4931
+                        Position: {X: 0.30752453, Y: 0.0, Z: -1.4557837}
+                        Rotation: {X: 0.0, Y: 0.7233089, Z: 0.0, W: 0.69052464}
+                        Scale: {X: 2.0, Y: 2.0, Z: 2.0}
+                        Children: {}
+                    abc027c76bda341b569313b628a91911: !ModelComponent
+                        Id: 832287f8-65e0-4a8d-b0a7-26e11fe9ba1f
+                        Model: 2ede8606-21a1-40f9-887b-aa0b0a22c543:sephi/scene
+                        Materials: {}
+                    987b238d47f4dd2d474373373af8b84d: !StaticColliderComponent
+                        Id: 83bf342c-44a3-46d1-9427-51934bf8fefc
+                        CanSleep: false
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            0a486e0e1e3ae04ddf3c978b35d08fae: !StaticMeshColliderShapeDesc
+                                Model: 2ede8606-21a1-40f9-887b-aa0b0a22c543:sephi/scene
+        -   Entity:
+                Id: c5a3804d-e783-4120-8ac4-326fee1d8972
+                Name: Skybox
+                Components:
+                    47882422d53a13f5e0d8bd5aac0ac3e3: !TransformComponent
+                        Id: 8af5d194-db71-4931-be25-ee592dfb57cf
+                        Position: {X: 0.0, Y: 2.0, Z: -2.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    9c491b1dd96d0479007efc90a6624e60: !BackgroundComponent
+                        Id: eb9b8c1f-c244-4655-ba6f-54c8eb25eb7a
+                        Texture: 29408544-7c58-4eb7-aa45-7ea0102f4f90:Skybox texture
+                        Intensity: 0.2
+                    c75f56fcab312e6f63960f283c6086f5: !LightComponent
+                        Id: 7042c046-46b9-4846-a149-dcadb4988593
+                        Type: !LightSkybox
+                            Skybox: 2dc8a3bb-8a4d-4d9a-8a4f-5067f65daafb:Skybox
+        -   Entity:
+                Id: e15149e3-3d7a-498f-87b7-5ac4361ee5d7
+                Name: Ground
+                Components:
+                    4e463310e18efff110a49914aa000bbe: !TransformComponent
+                        Id: 585f54c1-b0ad-4b5d-9b27-903c7bee31c7
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 10.0, Y: 1.0, Z: 10.0}
+                        Children: {}
+                    d5b6b24728bd0b221ea7ae8e77831aba: !ModelComponent
+                        Id: 3c10cd6f-2f93-4051-b3db-7ff656f02e29
+                        Model: 3f599aa9-9de0-4038-9c8f-e86fd32964ea:other/Ground
+                        Materials: {}
+                    33177fb1b3312f5f1bce520283a4c345: !StaticColliderComponent
+                        Id: c32f921e-96cf-4f39-aeeb-7c7f5d6b6638
+                        CanSleep: false
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            d2d1c26ea06bbe04d648881685ef9b76: !StaticMeshColliderShapeDesc
+                                Model: 3f599aa9-9de0-4038-9c8f-e86fd32964ea:other/Ground
+        -   Entity:
+                Id: eaf6056c-f8e9-4ba0-8fb9-f9334ed9cab8
+                Name: snowPlane
+                Components:
+                    641879a511624317c8e5e3e7ff31403b: !TransformComponent
+                        Id: 0fcde5d5-bf3a-42c3-9648-40065ab24a54
+                        Position: {X: 0.0, Y: 8.0, Z: 0.0}
+                        Rotation: {X: -0.0, Y: -0.70710677, Z: 0.0, W: 0.70710677}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    63b288aeeb2abe88b8d93c0619629de9: !ModelComponent
+                        Id: bddef056-258e-49da-8c2f-f24db66340d8
+                        Model: 469a2858-1220-4d72-b4d2-80706fb24f0c:mountain/snowPlane
+                        IsShadowCaster: false
+                        Materials:
+                            8df5269e1642de40842053123de17311~0: e4951b37-a858-44bf-948a-37b9569a2093:mountain/snowMAT
+                    0ef2cc9ec34b0a819a8aa1a27045381f: !MountainProj.SnowCullFix,MountainProj
+                        Id: c39b4ccc-cb6c-41c3-a7b9-34d4555e7d4b
+                        minPoint: {X: -200.0, Y: -200.0, Z: -200.0}
+                        maxPoint: {X: 200.0, Y: 200.0, Z: 200.0}
+                        radius: 200.0

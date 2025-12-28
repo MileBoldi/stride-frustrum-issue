@@ -1,0 +1,14 @@
+!ProceduralModelAsset
+Id: 469a2858-1220-4d72-b4d2-80706fb24f0c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Type: !PlaneProceduralModel
+    Size: {X: 100.0, Y: 100.0}
+    Tessellation: {X: 64, Y: 64}
+    Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+    UvScale: {X: 1.0, Y: 1.0}
+    LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+    NumberOfTextureCoordinates: 10
+    MaterialInstance:
+        Material: e4951b37-a858-44bf-948a-37b9569a2093:mountain/snowMAT
+        IsShadowCaster: false

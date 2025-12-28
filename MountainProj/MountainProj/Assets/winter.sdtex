@@ -1,0 +1,10 @@
+!Texture
+Id: 51a9e9cc-bad9-41a5-8ca9-14b33fc7922c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file winter.png
+IsCompressed: false
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+GenerateMipmaps: false
+IsStreamable: false

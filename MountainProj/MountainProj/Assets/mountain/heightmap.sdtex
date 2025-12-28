@@ -1,0 +1,14 @@
+!Texture
+Id: d056e2f9-96f8-4dbc-9c87-c7ceff17d67b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file heightmap.bmp
+Width: 2820.0
+Height: 1200.0
+IsSizeInPercentage: false
+IsCompressed: false
+Type: !ColorTextureType
+    UseSRgbSampling: false
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+GenerateMipmaps: false
+IsStreamable: false

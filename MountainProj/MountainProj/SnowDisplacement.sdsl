@@ -1,0 +1,21 @@
+// Copyright (c) .NET Foundation and Contributors (https://dotnetfoundation.org/ & https://stride3d.net) and Silicon Studio Corp. (https://www.siliconstudio.co.jp)
+// Distributed under the MIT license. See the LICENSE.md file in the project root for more information.
+
+shader SnowDisplacement : ComputeColor, Texturing
+{
+
+    compose ComputeColor texLow;
+
+    compose ComputeColor texHigh;
+
+    compose ComputeColor globalOffset;
+    override float4 Compute()
+    {
+        float4 cLow = texLow.Compute();
+        float4 cHigh = texHigh.Compute();
+        float i = 0;
+        i += cLow.x;
+        i += cHigh.x*256;
+        return float4(i*2.56 + globalOffset.Compute().x,0,0,0);
+    }
+};

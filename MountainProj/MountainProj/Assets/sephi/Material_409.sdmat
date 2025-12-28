@@ -1,0 +1,20 @@
+!MaterialAsset
+Id: 72a97561-47d9-4114-a886-dd6f6813dfce
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Attributes:
+    Diffuse: !MaterialDiffuseMapFeature
+        DiffuseMap: !ComputeTextureColor
+            Texture: 1d9207e4-d81d-4e1d-8ab9-37c0ca084bb3:sephi/Material_409_baseColor
+            FallbackValue:
+                Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+            Scale: {X: 1.0, Y: 1.0}
+            Offset: {X: 0.0, Y: 0.0}
+            Swizzle: null
+    DiffuseModel: !MaterialDiffuseCelShadingModelFeature
+        FakeNDotL: 1.0
+        RampFunction: !MaterialCelShadingLightDefault
+            IsBlackAndWhite: false
+    Overrides:
+        UVScale: {X: 1.0, Y: 1.0}
+Layers: {}

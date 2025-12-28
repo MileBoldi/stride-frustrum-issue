@@ -1,0 +1,20 @@
+!Model
+Id: 712d6289-efbd-4077-9d8e-90dc108ae243
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../mountain-low-poly/source/Untitled 1.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    406a7f60284f232618f55115cb1ef5f8:
+        Name: DefaultMaterial
+        MaterialInstance:
+            Material: null
+    f319c162c845da4dd10b897cd46e340b:
+        Name: default
+        MaterialInstance:
+            Material: null
+DeduplicateMaterials: false
+Modifiers: {}
+~SourceHashes:
+    68289371d74aba77d5d004809a7a066b~../mountain-low-poly/source/Untitled 1.obj: 2db6f7aacdbba3e0ba9b41c7511d336d
